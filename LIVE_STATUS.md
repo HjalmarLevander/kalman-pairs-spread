@@ -5,16 +5,16 @@ _Auto-updated by `scripts/alpaca_paper_trade.py` -- last run 2026-12-02._
 **Status page; results are early and statistically weak.** Per [PAPER_TRADING_PROTOCOL.md](PAPER_TRADING_PROTOCOL.md), a minimum 3-month evaluation window was pre-committed before any Sharpe/P&L number here would be statistically meaningful -- showing one earlier would just be noise dressed up as a result. This page shows the system is genuinely running against a live Alpaca paper account, nothing more, until that window closes.
 
 - **Days into evaluation window**: 102 / 90 (0 remaining before a go/no-go is even eligible)
-- **Account equity**: $97,855.18
+- **Account equity**: $97,874.71
 
 ## Open positions
 
 | symbol | side | qty | market value |
 |---|---|---|---|
-| JBLU | short | -1357 | $-5,156.60 |
-| KO | long | 60.608488612 | $5,762.16 |
-| LUV | long | 114.07395429 | $5,267.94 |
-| PEP | short | -41 | $-5,863.41 |
+| JBLU | short | -1357 | $-5,129.32 |
+| KO | long | 60.608488612 | $5,784.47 |
+| LUV | long | 114.07395429 | $5,247.40 |
+| PEP | short | -41 | $-5,872.94 |
 
 ## Per-pair status
 
