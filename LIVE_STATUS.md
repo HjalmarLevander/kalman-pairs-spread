@@ -5,19 +5,19 @@ _Auto-updated by `scripts/alpaca_paper_trade.py` -- last run 2026-12-17._
 **Status page; results are early and statistically weak.** Per [PAPER_TRADING_PROTOCOL.md](PAPER_TRADING_PROTOCOL.md), a minimum 3-month evaluation window was pre-committed before any Sharpe/P&L number here would be statistically meaningful -- showing one earlier would just be noise dressed up as a result. This page shows the system is genuinely running against a live Alpaca paper account, nothing more, until that window closes.
 
 - **Days into evaluation window**: 117 / 90 (0 remaining before a go/no-go is even eligible)
-- **Account equity**: $98,120.39
+- **Account equity**: $98,133.11
 
 ## Open positions
 
 | symbol | side | qty | market value |
 |---|---|---|---|
-| CSX | long | 159.331406153 | $7,487.78 |
-| KO | long | 56.154079861 | $5,212.78 |
-| LUV | long | 114.07395429 | $4,662.77 |
-| MA | long | 13.062864019 | $8,410.79 |
-| PEP | short | -38 | $-5,178.64 |
-| UNP | short | -27 | $-7,486.69 |
-| V | short | -20 | $-8,434.10 |
+| CSX | long | 159.331406153 | $7,490.17 |
+| KO | long | 56.154079861 | $5,202.39 |
+| LUV | long | 114.07395429 | $4,690.15 |
+| MA | long | 13.062864019 | $8,414.44 |
+| PEP | short | -38 | $-5,183.77 |
+| UNP | short | -27 | $-7,493.58 |
+| V | short | -20 | $-8,432.40 |
 
 ## Per-pair status
 
